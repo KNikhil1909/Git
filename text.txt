@@ -1,0 +1,52 @@
+Armstrong number-->adding all the digits with the power as there number of digits and is true when the sum is equal to the given 
+number.
+
+Perfect number-->by adding all the factors of the given number except the number as itself is a factor should be equal to the 
+given number.
+
+Palindrome-->When we reverse a number or series it should be same as the original one.
+
+fibanocci series-->If the third number is the sum of preceeding two numbers the the trio is called as fibanocci series.
+
+Harshad number-->If the sum of all the digits is equal to the original number then the number is called as harshad number.
+
+for prime number the range should be upto the number only.
+
+to convert a string digit into the number of itseld subtract the ascii value of the digit form digit zero.
+
+factors and the numbers which are divisible are the same.
+
+if a alphabet is in upper case, add the ascii value of the alphabet
+
+================================
+in nested functions like function ina function.
+case->1
+if we print in the function (basic)
+we can just call the inner function at the end of the outer function and when we run the outer function
+we can directly see the output of the inner function.without paranthesis.
+
+case-->2
+if we use return in the functions.
+if we want to run something from a inner function without any arguments and parameters passed we have to return the inner
+ function with paranthesis at the end of the outer function.
+
+or if we return the inner function without () then when call the outer function it shows in a functional format.
+and still w need the output then we have assign () for the variable where outer function is called.
+
+if we gave an argument declaration in outer and inner function.when we call the function the parameters should given as.
+fisrt a variable is used to call the overall function.so the variable consists the inner function and we have to give
+parametrs for the variable for inner functions.while calling the inner in outer ()are not advised.
+
+if we want to give parameters for outer only: then we have to declare at the outer only. and while returning the inner function 
+in the outer function pass that argument in the (). so that in outer only the parameter is passed directly.
+
+
+
+
+
+types of parameters:
+
+
+1.Positional parameters:
+Positional parameters in Python are parameters that receive values based on their position in the function call, 
+matching the order in which they are defined in the function.
